@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anubhav Kashyap | Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Anubhav Kashyap: education, skills and projects.">
+  <meta name="theme-color" content="#0a0f1e">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading screen -->
+  <div id="loader" aria-hidden="true"><span class="loader-ring"></span></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Navigation -->
+  <header id="navbar">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="#home" class="logo">Anubhav<span>.dev</span></a>
+      <button id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-hello">Hi, I'm</p>
+          <h1>Anubhav Kashyap</h1>
+          <p class="hero-role">Add your role here</p>
+          <p class="typing-line">I'm a <span id="typing" aria-live="off"></span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="hero-intro">[Add a short introduction about yourself.]</p>
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame" role="img" aria-label="Profile photo placeholder for Anubhav Kashyap">
+            <span>AK</span>
+            <small>Add your photo: replace with &lt;img src="profile.jpg" alt="Anubhav Kashyap"&gt;</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="reveal">About Me</h2>
+        <div class="about-grid">
+          <div class="glass reveal">
+            <p>Hi, I'm Anubhav Kashyap. [Add your course and college here.]</p>
+            <p>[Add a short line about your interests and what you enjoy building.]</p>
+            <p>[Add the skills and topics you are currently learning.]</p>
+          </div>
+          <div class="glass reveal">
+            <h3>Career Objective</h3>
+            <p>[Add your career objective here.]</p>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="reveal">Education</h2>
+        <div class="glass edu reveal">
+          <h3>[Add your degree]</h3>
+          <p class="muted">[Add your specialization]</p>
+          <p>[Add your college or university]</p>
+          <ul class="chips">
+            <li>Add your year</li>
+            <li>Add your session</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="reveal">Technical Skills</h2>
+        <div class="skill-grid">
+          <article class="glass reveal"><h3>Programming Languages</h3><ul class="chips"><li>Add skill</li></ul></article>
+          <article class="glass reveal"><h3>Web Development</h3><ul class="chips"><li>Add skill</li></ul></article>
+          <article class="glass reveal"><h3>Database</h3><ul class="chips"><li>Add skill</li></ul></article>
+          <article class="glass reveal"><h3>Data Science</h3><ul class="chips"><li>Add skill</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="reveal">Projects</h2>
+        <p class="muted reveal">GitHub and demo links are placeholders until the repositories are published.</p>
+        <div class="project-grid">
+          <article class="glass project reveal">
+            <div class="project-visual v1" role="img" aria-label="Project one visual placeholder">01</div>
+            <h3>Project One</h3>
+            <p>Short description of your first project.</p>
+            <p class="stack">Tech stack: add confirmed technologies</p>
+            <div class="btn-row"><a class="btn btn-small" href="#" data-placeholder>GitHub</a><a class="btn btn-small btn-ghost" href="#" data-placeholder>Live Demo</a></div>
+          </article>
+          <article class="glass project reveal">
+            <div class="project-visual v2" role="img" aria-label="Project two visual placeholder">02</div>
+            <h3>Project Two</h3>
+            <p>Short description of your second project.</p>
+            <p class="stack">Tech stack: add confirmed technologies</p>
+            <div class="btn-row"><a class="btn btn-small" href="#" data-placeholder>GitHub</a><a class="btn btn-small btn-ghost" href="#" data-placeholder>Live Demo</a></div>
+          </article>
+          <article class="glass project reveal">
+            <div class="project-visual v3" role="img" aria-label="Project three visual placeholder">03</div>
+            <h3>Project Three</h3>
+            <p>Short description of your third project.</p>
+            <p class="stack">Tech stack: add confirmed technologies</p>
+            <div class="btn-row"><a class="btn btn-small" href="#" data-placeholder>GitHub</a><a class="btn btn-small btn-ghost" href="#" data-placeholder>Live Demo</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="reveal">Certifications</h2>
+        <div class="glass empty reveal">
+          <p>Certificates will be added here once documents are available.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" class="section">
+      <div class="container">
+        <h2 class="reveal">Resume</h2>
+        <div class="glass empty reveal">
+          <p>Resume is not uploaded yet. Add <code>resume.pdf</code> to this folder and update the button link.</p>
+          <a class="btn btn-primary" href="#" data-placeholder>Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="reveal">Contact Me</h2>
+        <div class="contact-grid">
+          <div class="glass reveal">
+            <h3>Get in touch</h3>
+            <ul class="contact-list">
+              <li><a href="#" data-placeholder>Email: your-email@example.com (placeholder)</a></li>
+              <li><a href="#" data-placeholder>GitHub: profile link (placeholder)</a></li>
+              <li><a href="#" data-placeholder>LinkedIn: profile link (placeholder)</a></li>
+              <li>Location: add your location</li>
+            </ul>
+            <div class="socials">
+              <a href="#" data-placeholder aria-label="GitHub (placeholder)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+              <a href="#" data-placeholder aria-label="LinkedIn (placeholder)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.75 9.75h3.83v1.54h.05c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4z"/></svg></a>
+              <a href="#" data-placeholder aria-label="Email (placeholder)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.5 7v.1L12 12.4 19.5 7.1V7z"/></svg></a>
+            </div>
+          </div>
+          <form id="contact-form" class="glass reveal" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <span class="error" id="name-error"></span>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <span class="error" id="email-error"></span>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <span class="error" id="message-error"></span>
+            <button type="submit" class="btn btn-primary">Check Message</button>
+            <p id="form-status" role="status"></p>
+            <p class="muted small">This form is not connected to an email service yet, so messages are not sent.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Anubhav Kashyap. Built with HTML, CSS and JavaScript.</p></footer>
+  <button id="back-to-top" aria-label="Back to top">&uarr;</button>
+  <script src="script.js"></script>
+</body>
+</html>
